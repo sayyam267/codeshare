@@ -1,0 +1,16 @@
+{
+  "name": "codeshare-server",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "cors": "latest",
+    "diff-match-patch": "latest",
+    "express": "latest",
+    "express-rate-limit": "latest",
+    "socket.io": "latest"
+  }
+}

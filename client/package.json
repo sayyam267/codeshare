@@ -1,0 +1,26 @@
+{
+  "name": "codeshare-client",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@guolao/vue-monaco-editor": "latest",
+    "diff-match-patch": "latest",
+    "nanoid": "latest",
+    "socket.io-client": "latest",
+    "vue": "latest",
+    "vue-router": "latest",
+    "@vueuse/core": "latest"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "latest",
+    "vite": "latest",
+    "tailwindcss": "latest",
+    "@tailwindcss/vite": "latest",
+    "autoprefixer": "latest"
+  }
+}
